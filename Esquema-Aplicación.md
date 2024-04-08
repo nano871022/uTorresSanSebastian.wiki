@@ -1,3 +1,3 @@
 Esquema de la Aplicación
 
-<img src=""/>
+<img src="https://github.com/nano871022/uTorresSanSebastian/blob/wiki-images/torres-san-sebastian-app-app-schema.drawio.png"/>
