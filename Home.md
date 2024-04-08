@@ -1,1 +1,1 @@
-Welcome to the uTorresSanSebastian wiki!
+Esta aplicación contiene toda la información relacionada sobre las reglas de la unidad Residencial de Torres de San Sebastián
