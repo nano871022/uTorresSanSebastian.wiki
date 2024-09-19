@@ -11,6 +11,34 @@ Mejora de la aplicación: Los datos recopilados se utilizan exclusivamente para 
 
 Análisis: Podemos utilizar herramientas de análisis para recopilar datos agregados y anónimos sobre el uso de la aplicación, lo que nos permite comprender mejor cómo se utiliza y realizar mejoras.
 
+
+Introduction
+This Privacy Policy describes how JAPL.dev collects, uses, and protects the information obtained through the "Torres de San Sebastián" app. We respect your privacy and are committed to protecting your personal data.
+
+Data Collection
+Non-personal data: The app may collect non-personal data, such as device model, operating system version, and app information, for the purpose of improving user experience and diagnosing technical issues.
+
+No personal data collected: The app does not collect any type of personally identifiable information, such as names, email addresses, phone numbers, or other information that could be used to identify you.
+
+Data Usage
+App improvement: The collected data is used exclusively to improve the app's performance, identify and resolve technical issues, and personalize the user experience.
+
+Analytics: We may use analytics tools to collect aggregated and anonymous data about app usage, allowing us to better understand how it is used and make improvements.
+
+Data Security
+Security measures: We implement reasonable security measures to protect your data from unauthorized access, alteration, disclosure, or destruction.  
+
+Storage: Data is stored on secure and protected servers.
+
+Data Sharing
+No data sharing: We do not share, sell, or rent your personal data to third parties.
+
+Changes to this Policy
+We reserve the right to modify this Privacy Policy at any time. We will notify you of any significant changes to this Policy by posting a new version in the app.  
+
+Contact
+If you have any questions about this Privacy Policy, you can contact us at  [comunicaciones@japl.dev](mailto:comunicaciones@japl.dev).
+
 Seguridad de los Datos
 Medidas de seguridad: Implementamos medidas de seguridad razonables para proteger tus datos de accesos no autorizados, alteraciones, divulgación o destrucción.
 
