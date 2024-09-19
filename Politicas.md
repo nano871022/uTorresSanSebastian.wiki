@@ -11,6 +11,8 @@ Mejora de la aplicación: Los datos recopilados se utilizan exclusivamente para 
 
 Análisis: Podemos utilizar herramientas de análisis para recopilar datos agregados y anónimos sobre el uso de la aplicación, lo que nos permite comprender mejor cómo se utiliza y realizar mejoras.
 
+***
+
 
 Introduction
 This Privacy Policy describes how JAPL.dev collects, uses, and protects the information obtained through the "Torres de San Sebastián" app. We respect your privacy and are committed to protecting your personal data.
